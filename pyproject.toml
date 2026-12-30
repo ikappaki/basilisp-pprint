@@ -1,17 +1,15 @@
 [tool.poetry]
 name = "basilisp-pprint"
 version = "0.2.0"
-description = ""
+description = "A port of the clojure.pprint pretty printing library to Basilisp"
 authors = ["ikappaki <ikappaki@users.noreply.github.com>"]
 readme = "README.md"
+homepage = "https://github.com/ikappaki/basilisp-pprint"
 packages = [{include = "basilisp_pprint", from = "src"}]
 
-[project.urls]
-Homepage = "https://github.com/ikappaki/basilisp-pprint"
-
 [tool.poetry.dependencies]
-python = "^3.9"
-basilisp = ">=0.4.0"
+python = "^3.10"
+basilisp = ">=0.5.1"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.3.3"
