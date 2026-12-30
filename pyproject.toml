@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "basilisp-pprint"
-version = "0.2.0"
+version = "0.3.0"
 description = "A port of the clojure.pprint pretty printing library to Basilisp"
 authors = ["ikappaki <ikappaki@users.noreply.github.com>"]
 readme = "README.md"
