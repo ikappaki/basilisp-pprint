@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.3.0
+
 - Upgraded min Basilisp version to 0.5.1.
 - Fixed the library failing to load on Basilisp 0.5.x.
 - Dropped Python 3.9 support, following Basilisp.
