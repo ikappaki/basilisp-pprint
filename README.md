@@ -134,7 +134,7 @@ The approach taken for this port was to make as few changes as possible to the o
 To run the test suite, use the following command:
 
 ```shell
-basilsp test
+basilisp test
 ```
 
 ## License

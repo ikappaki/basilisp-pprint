@@ -81,7 +81,7 @@ variable for sorting unsorted collection before printing them out.
 ;; https://github.com/basilisp-lang/basilisp/issues/416
 (defn- array-map
   [& vecs]
-  (into {} (partition 2 vecs)))
+  (apply hash-map vecs))
 
 ;; There is no planned support for STM functions in Basilisp, create
 ;; trivial version of them around an atom.

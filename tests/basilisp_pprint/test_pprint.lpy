@@ -13,7 +13,7 @@
 
 ;; Port to Basilisp started from
 ;; https://github.com/clojure/clojure/blob/08a2d9bdd013143a87e50fa82e9740e2ab4ee2c2/test/clojure/test_clojure/pprint.clj
-(ns tests.basilisp-pprint.test-pprint
+(ns basilisp-pprint.test-pprint
   (:refer-basilisp :exclude [format])
   (:require [basilisp.string :as str])
   (:use [basilisp.test :only (deftest is are run-tests)]
@@ -1006,7 +1006,7 @@ Usage: *hello*
 
   (binding [*print-pprint-dispatch* simple-dispatch]
     (write (var Foo) :stream nil))
-  "#'tests.basilisp-pprint.test-pprint/Foo"
+  "#'basilisp-pprint.test-pprint/Foo"
 )
 
 

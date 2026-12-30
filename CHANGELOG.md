@@ -2,10 +2,14 @@
 
 ## Unreleased
 
+- Upgraded min Basilisp version to 0.5.1.
+- Fixed the library failing to load on Basilisp 0.5.x.
+- Dropped Python 3.9 support, following Basilisp.
+
 ## 0.2.0
 
 - Upgraded min basilisp version to 0.4.0.
-- Replaced custom proxy function with the built-in `basilip.core/proxy`.
+- Replaced custom proxy function with the built-in `basilisp.core/proxy`.
 
 ## 0.1.1
 
